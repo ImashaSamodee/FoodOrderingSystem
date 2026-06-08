@@ -117,8 +117,8 @@ No installations required — just a modern web browser.
 
 ## 📞 Contact
 
-- 📧 imashasa@gmail.com / samodee@gmail.com
-- 📍 Locations: Sri Lanka, USA, India, Japan, Italy
+- 📧 imashasasamodee@gmail.com / isamodee@gmail.com
+- 📍 Locations: Sri Lanka
 - 🚀 Services: Fast Delivery · Easy Payments · 24×7 Service
 
 ---
